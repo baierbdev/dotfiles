@@ -34,6 +34,9 @@ require('mini.tabline').setup()
 require("mini.pairs").setup()
 require('mini.starter').setup()
 require('mini.git').setup()
+require('mini.sessions').setup() 
+require('mini.input').setup() 
+require('mini.notify').setup() 
 require('dropbar').setup()
 require('which-key').setup()
 require("nvim-tree").setup()
@@ -60,6 +63,11 @@ vim.o.pumborder='rounded'
 
 map('i', '<C-Space>', function()  vim.lsp.completion.get() end)
 map('n', '<Leader>e','<cmd>NvimTreeToggle<CR>', { desc = "Explorer"})
+map('n', '<Leader>sn', function()  MiniSessions.write(MiniInput.get()) end, { desc = "Save Session"})
+map('n', '<Leader>sr', function()  MiniSessions.read(MiniInput.get()) end, { desc = "Read Session"})
+map('n', '<Leader>ss', function()  MiniSessions.select() end, { desc = "Select Session"})
+map('n', '<Leader>sd', function()  MiniSessions.delete(MiniInput.get()) end, { desc = "Delete Session"})
+map('n', '<Leader>sl', function()  MiniSessions.get_latest() end, { desc = "Last Session"})
 
 vim.lsp.enable({ "clangd" , "typescript-language-server", "gopls", "texlab" })
 
