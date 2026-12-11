@@ -27,6 +27,7 @@ vim.pack.add({
     { src = 'https://github.com/Bekaboo/dropbar.nvim', version = 'master' },
     { src = 'https://github.com/nvim-tree/nvim-tree.lua', version = 'master' },
     { src = 'https://github.com/MeanderingProgrammer/render-markdown.nvim', version = 'main' },    
+    { src = 'https://github.com/catgoose/nvim-colorizer.lua', version = 'master' },    
 })
 
 
@@ -44,6 +45,7 @@ require('dropbar').setup()
 require('which-key').setup()
 require("nvim-tree").setup()
 require('render-markdown').setup({})
+require('colorizer').setup({})
 
 vim.cmd("colorscheme koda")
 
