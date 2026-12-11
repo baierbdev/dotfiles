@@ -26,6 +26,7 @@ vim.pack.add({
     { src = 'https://github.com/folke/which-key.nvim', version = 'main' },
     { src = 'https://github.com/Bekaboo/dropbar.nvim', version = 'master' },
     { src = 'https://github.com/nvim-tree/nvim-tree.lua', version = 'master' },
+    { src = 'https://github.com/MeanderingProgrammer/render-markdown.nvim', version = 'main' },    
 })
 
 
@@ -37,12 +38,16 @@ require('mini.git').setup()
 require('mini.sessions').setup() 
 require('mini.input').setup() 
 require('mini.notify').setup() 
+require('mini.indentscope').setup() 
+require('mini.icons').setup() 
 require('dropbar').setup()
 require('which-key').setup()
 require("nvim-tree").setup()
+require('render-markdown').setup({})
 
 vim.cmd("colorscheme koda")
 
+MiniIcons.mock_nvim_web_devicons()
 
 vim.api.nvim_create_autocmd('LspAttach', {
     callback = function(ev)
