@@ -1,0 +1,13 @@
+require('mini.statusline').setup()
+require('mini.tabline').setup()
+require("mini.pairs").setup()
+require('mini.starter').setup()
+require('mini.git').setup()
+require('mini.sessions').setup() 
+require('mini.input').setup() 
+require('mini.notify').setup() 
+require('mini.indentscope').setup() 
+require('mini.icons').setup() 
+
+MiniIcons.mock_nvim_web_devicons()
+MiniIcons.tweak_lsp_kind()
