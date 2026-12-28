@@ -35,9 +35,17 @@ vim.pack.add({
     { src = 'https://github.com/mfussenegger/nvim-dap', version = 'master' },    
     { src = 'https://github.com/rcarriga/nvim-dap-ui', version = 'master' },    
     { src = 'https://github.com/nvim-neotest/nvim-nio', version = 'master' },    
+    { src = 'https://github.com/ibhagwan/fzf-lua', version = 'master' },    
+    { src = 'https://github.com/akinsho/toggleterm.nvim', version = 'main' },    
+    { src = 'https://github.com/MunifTanjim/nui.nvim', version = 'main' },    
+    { src = 'https://github.com/folke/noice.nvim', version = 'main' },    
+    { src = 'https://github.com/theHamsta/nvim-dap-virtual-text', version = 'master' },    
+    { src = 'https://github.com/lewis6991/gitsigns.nvim', version = 'main' },    
+    { src = 'https://github.com/folke/todo-comments.nvim', version = 'main' },    
+    { src = 'https://github.com/folke/trouble.nvim', version = 'main' },    
+    { src = 'https://github.com/sindrets/diffview.nvim', version = 'main' },    
 })
 
-require('config.golang')
 require('config.mini')
 require('config.ui')
 require('config.languages')
@@ -47,6 +55,7 @@ require('config.keymap')
 require('config.completion')
 require('config.dap')
 require('config.resty')
+require('config.golang')
 
 vim.cmd("colorscheme koda")
 
